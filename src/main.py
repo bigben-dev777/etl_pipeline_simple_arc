@@ -205,9 +205,6 @@ class ETLPipeline:
                 # Add source metadata
                 df["_source_file"] = file_path.name
                 df["_extraction_time"] = datetime.now()
-                # df.sample(30).to_csv(
-                #     "debug_extracted_sample.csv", index=False
-                # )  # Debug sample
 
                 raw_data[file_path.name] = df
 
